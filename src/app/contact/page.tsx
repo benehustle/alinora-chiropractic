@@ -78,9 +78,9 @@ export default function ContactPage() {
                 </h3>
                 <ul className="space-y-2">
                   {OPENING_HOURS.map((row) => (
-                    <li key={row.day} className="flex justify-between gap-6 text-sm text-brand-muted max-w-xs">
-                      <span className="font-medium text-brand-dark">{row.day}</span>
-                      <span>{row.hours}</span>
+                    <li key={row.day} className="flex justify-between gap-4 text-sm text-brand-muted max-w-sm">
+                      <span className="font-medium text-brand-dark shrink-0">{row.day}</span>
+                      <span className="text-right">{row.hours}</span>
                     </li>
                   ))}
                 </ul>

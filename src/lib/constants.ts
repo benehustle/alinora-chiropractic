@@ -348,13 +348,13 @@ export const FAQ_ITEMS = [
 ];
 
 export const OPENING_HOURS = [
-  { day: "Monday", hours: "8:00 am – 6:00 pm" },
-  { day: "Tuesday", hours: "8:00 am – 6:00 pm" },
+  { day: "Monday", hours: "Closed" },
+  { day: "Tuesday", hours: "8:00 am – 12:00 pm" },
   { day: "Wednesday", hours: "Closed" },
-  { day: "Thursday", hours: "8:00 am – 5:00 pm" },
-  { day: "Friday", hours: "8:00 am – 12:00 pm" },
-  { day: "Saturday", hours: "Closed" },
-  { day: "Sunday", hours: "9:00 am – 1:00 pm" },
+  { day: "Thursday", hours: "8:00 am – 6:00 pm" },
+  { day: "Friday", hours: "Closed" },
+  { day: "Saturday", hours: "8:00 am – 12:00 pm (every fortnight)" },
+  { day: "Sunday", hours: "8:00 am – 2:00 pm" },
 ];
 
 export const CLINIC_INFO = {
