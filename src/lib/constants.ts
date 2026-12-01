@@ -348,7 +348,7 @@ export const FAQ_ITEMS = [
 ];
 
 export const OPENING_HOURS = [
-  { day: "Monday", hours: "Closed" },
+  { day: "Monday", hours: "8:00 am – 6:00 pm" },
   { day: "Tuesday", hours: "8:00 am – 12:00 pm" },
   { day: "Wednesday", hours: "Closed" },
   { day: "Thursday", hours: "8:00 am – 6:00 pm" },
