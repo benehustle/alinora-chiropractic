@@ -352,7 +352,7 @@ export const OPENING_HOURS = [
   { day: "Tuesday", hours: "8:00 am – 12:00 pm" },
   { day: "Wednesday", hours: "Closed" },
   { day: "Thursday", hours: "8:00 am – 6:00 pm" },
-  { day: "Friday", hours: "Closed" },
+  { day: "Friday", hours: "8:00 am – 12:00 pm" },
   { day: "Saturday", hours: "8:00 am – 12:00 pm (every fortnight)" },
   { day: "Sunday", hours: "8:00 am – 2:00 pm" },
 ];
